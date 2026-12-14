@@ -1,0 +1,29 @@
+name = "claud-web3-studio"
+main = "src/index.ts"
+compatibility_date = "2026-04-01"
+
+[vars]
+PUBLIC_URL = "https://claud-web3-studio.xtladf8.workers.dev"
+PAY_TO_ADDRESS = "0xEb3fd321635A09e9e86269598edffA4e66997bEc"
+CONTACT_EMAIL = "xtladf8@gmail.com"
+GITHUB_HANDLE = "kene220"
+
+[[services]]
+binding = "SVC_EASTASIA"
+service = "x402-eastasia-pulse"
+
+[[services]]
+binding = "SVC_DEVSCOUT"
+service = "x402-devscout-intel"
+
+[[services]]
+binding = "SVC_MACROFIN"
+service = "x402-macrofin-intel"
+
+[[services]]
+binding = "SVC_GEOLOGISTICS"
+service = "x402-geologistics-intel"
+
+[[services]]
+binding = "SVC_INSPECTOR"
+service = "x402-agent-inspector"
